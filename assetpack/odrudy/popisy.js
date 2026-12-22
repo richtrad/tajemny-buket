@@ -1,0 +1,41 @@
+(() => {
+  "use strict";
+  const tasting = {
+    agesBouquet: "Růžové bobule mají na slupce popelavé ojínění. Víno voní po sušených švestkách a po chlebové kůrce, která se u ohně trochu připálila. Ten, kdo tu naposledy večeřel, si zapomněl pohár. Po takové době už mu ho snad vracet nemusíme.",
+    legendWine: "Pod modročernou slupkou svítí šťáva jako jantar. První doušek chutná po lesních třešních, druhý po medu a jalovci. A po něčem, po čem máš chuť dělat přemety a házet chakramem. Při třetím si vzpomeneš na písničku, kterou tě nikdy nikdo neučil. Zpívá se v ní o legendách, hrdinech a králích.",
+    kingsToast: "Voní po černých třešních, medu a dubovém dřevě. Na jazyku zůstane ještě dlouho chuť hořkých mandlí. Hrobník pozvedl sklenku. „Na zdraví!“ Pak se rozhlédl po mohyle. „No, tak aspoň na to moje.“",
+    bloodSickle: "Na černé slupce svítí rudý srpek. První doušek chutná po višních a smetaně. Pak se jazykem mihne ostří tak tenké, že se pro jistotu podíváš do sklenky, komu patří ta červená.",
+    twinMoon: "Dvě bobule na jedné stopce. Tady se něco nepovedlo. Nebo je to naopak? Tmavá voní ostružiním, světlá studeným lipovým květem. Po prvním doušku vidíš na hladině dva měsíce. Po druhém je vidí i ten, kdo nepil. Po třetím máš chuť modlit se ke jménům, která jsi před chvílí ještě neznal...",
+    lastSip: "Hrozny se ti kroutí, jako by tě snad samy varovaly. Nebo si možná hrají na hada. Roba. Nebo Rose. Kdo ví. Víno voní po černém rybízu a mokrém kožichu. Kal se ve sklence po nalití pomalu šplhá po skle. Nahoru. Sklepník si k ochutnávce poznamenal jediné slovo. Jeho rukopis býval jistější.",
+    malt: "Zlatohnědé bobulky chrastí na větvičkách jako obilný klas. Ve víně je cítit kůrka právě vytažená z pece. Jako tekutý chléb národa českého. Jen ve víně. Jako by si Čechy podaly ruku s Moravou a zplodily toto. Až po druhém doušku si všimneš, že na jazyku zbylo pár zrnek popela.",
+    sunCut: "Žlutá slupka má na boku tenký měděný srpek a praská nečekaně snadno. Víno připomíná meruňky sušené na dubovém prkně. Patro prořízne čistě a rychle. Zlatá stopa po něm vydrží déle. Nevíš proč, ale máš pocit, že něco je prostě... správně. I Eukleides by měl z tohohle vína radost.",
+    oakBlood: "Těžké, tuhé bobule mají barvu zaschlé krve a jantaru. I samo víno je temně rudé a po prvním doušku ti trpké třísloviny stáhnou pusu tak, že se tomu dubu ani neomluvíš. Po druhém ti začne dřevěnět jazyk. Po třetím noha. Celou láhev bych vypít nezkoušel, ať ti nezačnou růst žaludy.",
+    moonDew: "Ze stříbrných bobulí visí fialové špičky jako kapky rosy na trávě v posledních paprscích zapadajícího měsíce. Víno je chladné, nečekaně sladké a voní lipovým květem. Když v poháru zůstane poslední doušek, podívej se, jestli v něm pořád plave Měsíc. A pozor na něj, abys nedostal chuť tančit nahý v jeho svitu.",
+    echoWine: "Modrozelené bobule zazvoní, když o sebe zavadí. Jak je to možný, netušíš. První doušek chutná po rybízu, druhý jako ozvěna toho prvního. Přiložíš ucho k hrdlu lahve. Uvnitř ještě někdo polyká. Možná to jsi ty sám. Možná dávní Keltové.",
+    stillWine: "Na šedomodré slupce sotva zahlédneš odlesk. Víno voní po mokré břidlici. Chvíli v něm hledáš chuť a pak si uvědomíš, že už dávno víš, kam zmizel hluk kolem stolu. Schvalují čtyři z pěti lidovců.",
+    nightHeart: "Tmavě fialové bobule mají jedinou rudou žilku, jako by uvnitř prosvítal žhavý uhlík. Buket má po ostružinách a něčem, co voní jako hořká čokoláda. Zvláštní. Víno je hutné a zprvu se zdá trpké, ale do hrdla pak snadno sklouzne. Každý doušek zahřeje teplem někde tam hluboko. A i prázdný pohár v dlani ještě chvilku tepe.",
+    musty: "Povlak na olivových bobulích voní jako mokrý pytel po obilí. V lisu víno zpění, ale chuť zůstane ve sklepě někde mezi shnilým jablkem a přestárlým zelím. Tenhle ročník se nevyvedl.",
+    normal: "Hrozny s tenkou slupkou jsou sladké a voní po višňovém dřevě. Víno je jemné a jako by v něm bylo cítit i trochu tepla, které si cihly schovaly na večer. Ale po kterém víně se člověk trochu nezahřeje, že?",
+    large: "Těžké, šťavnaté bobule napínají stopky. Při sběru stačí trochu přitlačit a šťáva vám teče až k lokti. Víno má lehkou, jemnou chuť, snad jen s náznakem mědi.",
+    wild: "Řídkými hrozny profukuje vítr. Víno stáhne pusu jako trnka utržená před prvním mrazem. Pak trpkost povolí, na jazyku zůstane svěžest mladé révy z bohaté půdy a vy máte chuť zkusit to celé ještě jednou.",
+    small: "Mohutné bobule jako by zevnitř zářily jemným zelenkavým světlem. Z celé hrsti přitom vylisujete sotva náprstek vína. Má podivnou chuť. Pálí, štípe, probere vás až do konečků prstů. Ale o druhý náprstek si stejně řeknete.",
+    mineral: "Na sytě fialových bobulích se v ranním mrazíku leskne jinovatka. Víno má barvu broušeného ametystu a jiskru jako od sluníčka. Takhle žádná květina nevoní. Chuť se rozvine už na patře a hned máte potřebu o ní s někým debatovat. Ať jste menší(k), nebo větší.",
+    pearl: "Když hrozen otočíš v dlani, přes růžové bobule přeběhne proužek mořské zeleně. Ve sklence je víno skoro slonovinové. Voní po bílé broskvi a na jazyku po něm zůstane zrnko soli. Kdo by u téhle zdi čekal moře?",
+    amber: "Proti světlu září bobule jako kapky sytě zlaté pryskyřice. Po štiplavé míze zbylo v chuti trochu pepřové pálivosti. Právě tolik, abyste si k dalšímu doušku museli ukrojit pořádné sousto kančí nebo jelení pečeně.",
+    milk: "Podivně bledé bobule jsou plné šťávy, která je podezřele bílá, skoro jako čerstvé mléko. Snad je to mléko. Na krávu, ze které zbyla jen lebka, slušná dojivost.",
+    cream: "Těžké, hutné bobule se sbírají jedna báseň. Párkrát sáhnete do listí a košík je plný. Víno stéká po skle v širokých smetanových pruzích. V jediném doušku je dost kalcia pro celou Partu hic.",
+    opal: "Jediný světle modrý hrozen téhle odrůdy naplní skoro celý pohár. Zkuste se skrz něj podívat do ohně v krbu. V rudomodrých pablescích zahlédnete krystal, po kterém má tohle suché víno svou výraznou trpkost.",
+    glass: "Tvrdé, sytě zbarvené bobule v lisu zapraskají jako tenký led. Z celé sklizně vyjde sotva pár sklenic tmavého, trpkého vína. Hořkost se vám usadí vzadu na patře a drží se tam, ať potom sníte nebo vypijete cokoli. Nakonec jste rádi, že těch sklenic nebylo víc.",
+    curd: "Do džbánku odkape trocha nakyslé syrovátky. Zbytek ročníku se dá nabírat lžičkou. Ale proč by to někdo dělal s vínem, které chutná jako zkyslé mléko?",
+    mud: "Buket po mokrém sklepě a mezi zuby trochu skřípe. V usazenině si můžete prohlédnout celý ročník v řezu. Doporučujeme jen prohlédnout. Nepít.",
+    bird: "Plné červené, trpké víno s dlouhou dochutí. Párování s drůbeží proběhlo už na římse. Na talíř tedy stačí lehký zeleninový salát.",
+    moleVelvet: "Tmavé, téměř černé víno s výraznou zemitou chutí, sametově hebké na patře. Má překvapivě dlouhý ocas. Vlastně ne. Ten byl docela krátký.",
+    grey: "Pod kouřově šedou slupkou voní lískové oříšky a polosuché víno po nich i chutná. Kde se v něm vzaly, nikdo netuší. Poslední drobné stopy končí na prahu nory. Nejlíp se pije s kámošem jako hrom. Jen pozor, jestli bude mňoukat.",
+    dandelion: "Se zlatavými hrozny připomíná i stará zeď rozkvetlou louku. Ještě než se napijete, medovou chuť prozradí omamná vůně, těžká sladkým pylem. Po jazyku víno stéká pomalu jako med. Když polknete, zůstane vám pod jazykem jemné brnění.",
+    amphora: "Okrové bobule překypují šťávou. Voní po zaprášených knihách, po hlíně a trochu taky po hnilobě. Ve sklence víno svítí mědí a voní jako dvůr, na který po dlouhém suchu poprvé prší. Jako by ve víně přebývalo něco, bez čeho by mohlo být ještě lepší...",
+    archiveFlower: "Zlatožluté plody potřebují dost vláhy, aby jejich medová sladkost splynula s tím, co z dávného vína zůstalo na dně amfory. Když vytáhnete zátku, zavoní seno a tmavý med. Na jazyku tohle bílé víno drhne, suché jak písky Sahary. Ale pokoj provoní sluncem zalité louky plné žlutých květů.",
+    archiveOpal: "Ve stínu má barvu šalvěje, proti světlu šeříku. Jak je to možné, nikdo neví. O BRDF totiž vinaři nevědí zhola nic. Po posledním doušku zůstane na dně perleťový kroužek. Co zůstane v člověku? Radši nevědět."
+  };
+  if (typeof window !== "undefined") window.RevaPopisy = tasting;
+  if (typeof module !== "undefined" && module.exports) module.exports = tasting;
+})();

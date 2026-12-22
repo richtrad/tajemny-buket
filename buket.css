@@ -1,0 +1,59 @@
+/* Navigace je společná mapě, čtečce a stromu. */
+@font-face{font-family:Pixelify;src:url(grafika/dm-sans.ttf) format("truetype");font-weight:100 900;font-display:swap;unicode-range:U+0030-0039}
+.wine-equation .eq-group{display:inline-flex;flex-wrap:wrap;align-items:center;gap:.22rem}
+.tree-atlas #recept .wine-equation{--eq-tile:clamp(28px,2.4vw,36px);gap:.22rem}
+.level-atlas [data-panel]{scroll-margin-top:155px}
+.secret-wine{padding-block:12px}
+.secret-wine summary{color:var(--berry);cursor:pointer;margin-bottom:8px}
+.level-atlas:has(.wall-gallery[hidden]) .plan-heading{display:none}
+.level-atlas:has(.wall-gallery[hidden]) .plan-layout{margin-top:22px}
+.level-atlas .wall-spread{scroll-margin-top:72px}
+body .top .wrap{width:min(1660px,96%)}
+body .top{background:#15121a;border-bottom:1px solid #453547;color:#fcedf3}
+body .top-row{min-height:64px;gap:15px}
+body .top .brand{font:650 clamp(1.48rem,2.1vw,1.9rem)/1 Pixelify,monospace;letter-spacing:-.03em}
+body .top nav{gap:clamp(16px,2.7vw,46px)}
+body .top nav a{font:600 .94rem/1.35 "DM Sans",sans-serif;white-space:nowrap;letter-spacing:0}
+body .top nav a[aria-current]{color:#ffb6d2;text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:7px}
+body .top nav .play-link{color:#a6e8c1;background:#23352e;border:1px solid #547963;border-radius:4px;padding:8px 14px}
+.top .play-shape{border-left-color:currentColor}
+body .top nav .play-link:hover{background:#32483e;text-decoration:none}
+body .skip:focus{color:#211821}
+footer{padding:10px 0 28px}
+.footer-inner{display:flex;justify-content:space-between}
+.text-atlas .wine-equation{font-family:Pixelify,monospace}
+.text-atlas .top nav a:hover,.level-atlas .top nav a:hover{text-underline-offset:6px}
+.text-atlas .shelf{min-width:0}
+.text-atlas .entry-links{flex-wrap:wrap}
+.text-atlas .reading p,.text-atlas .reading h2{overflow-wrap:anywhere}
+.level-atlas .section-links a,.level-atlas .card-links a{white-space:normal}
+@media(max-width:850px){
+  body .top-row{flex-wrap:wrap;padding:13px 0 16px}
+  body .top nav{width:100%;justify-content:space-between}
+  .level-atlas .wall-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .level-atlas .plan-layout,.level-atlas .survey,.level-atlas .briefing{grid-template-columns:minmax(0,1fr)}
+  .level-atlas .wall-nav{display:none}
+  .has-library .text-atlas .columns{grid-template-columns:minmax(0,1fr)}
+  .text-atlas .shelf{position:static}
+  .text-atlas #vysledky{max-height:210px}
+  .text-atlas .library-title{flex-wrap:wrap}
+}
+@media(max-width:620px){
+  body .top .wrap,.text-atlas .wrap,.level-atlas .wrap{width:94%}
+  body .top-row{gap:12px}
+  body .top nav{gap:4px}
+  body .top nav a{font-size:.82rem}
+  body .top nav .play-link{position:absolute;right:3%;top:13px;padding:7px 10px}
+  .level-atlas .wall-grid,.level-atlas .wine-list,.level-atlas .star-list li,.level-atlas .field-example{grid-template-columns:minmax(0,1fr)}
+  .level-atlas .wall-heading,.level-atlas .plan-heading,.level-atlas .section-title,.level-atlas .adjacent{align-items:flex-start;gap:10px;flex-wrap:wrap}
+  .level-atlas .map-stage .map-pin{font-size:.6rem;min-width:14px;height:14px}
+  .wall-spread,.text-atlas .entry{padding:15px}
+  .text-atlas #filtry label{min-width:0}
+  .text-atlas #filtry select{max-width:100%}
+  .text-atlas .entry-head{gap:8px}
+  .text-atlas .entry-head h2{font-size:1.55rem}
+  .text-atlas #listovani{gap:6px;padding:10px}
+  .text-atlas #listovani button{padding:5px;font-size:.95rem}
+  .text-atlas .entry-head .plate{max-width:27%}
+  .text-atlas .library-title{margin:0 0 12px}
+}

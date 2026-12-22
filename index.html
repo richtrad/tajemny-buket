@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<meta content="#19151f" name="theme-color"/>
+<title>Strom odrůd · Tajemný buket</title>
+<meta content="Vyber hrozen ve stromu odrůd hry Tajemný buket. Najdeš recept, výtěžnost a zdi, kde můžeš víno vypěstovat." name="description"/>
+<link href="grafika/znak.png" rel="icon" type="image/png"/>
+<link href="atlas.css" rel="stylesheet"/>
+<link href="assetpack/odrudy/rovnice.css" rel="stylesheet"/>
+<link href="strom.css" rel="stylesheet"/>
+<script defer="" src="assetpack/odrudy/popisy.js"></script>
+<script defer="" src="assetpack/odrudy/recepty.js"></script>
+<script defer="" src="odrudy.js"></script>
+<script defer="" src="strom.js"></script>
+<link href="buket.css" rel="stylesheet"/></head>
+<body class="tree-atlas">
+<a class="skip" href="#recept">Přejít na recept</a>
+<header class="top"><div class="wrap top-row"><a class="brand" href="./"><img alt="" height="36" src="grafika/znak.png" width="31"/><span>Tajemný buket</span></a><nav aria-label="Hlavní navigace"><a aria-current="page" href="index.html">Strom odrůd</a><a href="levely.html">Atlas zdí</a><a href="texty.html">Herní texty</a><a class="play-link" href="https://antonspelec.itch.io/tajemny-buket"><span aria-hidden="true" class="play-shape"></span>Hrát na itch.io</a></nav></div></header>
+<main class="wrap tree-page">
+<div class="tree-intro">
+<h1>Strom odrůd</h1>
+<div class="key"><span>Cesta k odrůdě</span><span>Další proměna</span></div>
+<div class="controls">
+<label class="show-secret"><input autocomplete="off" id="secret" type="checkbox"/> Tajná odrůda</label>
+<label class="go"><span class="visually-hidden">Vybrat odrůdu</span><select autocomplete="off" id="jump"></select></label>
+</div>
+</div>
+<div class="board">
+<div aria-label="Strom odrůd. Pomocí šipek můžeš procházet větve." class="tree-map-scroll" role="region" tabindex="0">
+<div aria-label="Větve od Rubínu od zdi" class="tree-map" role="group">
+<canvas aria-hidden="true" class="tree-lines"></canvas>
+</div>
+</div>
+<div aria-live="polite" id="peek"></div>
+</div>
+<div class="mobile-pan"><button aria-label="Posunout doleva" type="button">←</button><span>Posuň strom do stran</span><button aria-label="Posunout doprava" type="button">→</button></div>
+<section aria-labelledby="wine" id="recept" tabindex="-1"></section>
+<noscript>K procházení stromu je potřeba JavaScript. <a href="levely.html">Otevřít Atlas zdí</a></noscript>
+</main>
+</body>
+</html>

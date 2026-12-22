@@ -1,0 +1,64 @@
+.gloss-term:not(.gloss-pending) {
+  cursor: help;
+  pointer-events: auto;
+  text-decoration: underline dotted var(--gloss-underline, #789487);
+  text-decoration-thickness: max(1px, .075em);
+  text-underline-offset: .17em;
+}
+.gloss-term:not(.gloss-pending):is(:hover, :focus-visible, [aria-expanded="true"]) {
+  text-decoration-color: currentColor;
+  text-decoration-thickness: max(2px, .13em);
+}
+.gloss-term:focus-visible { outline: none; }
+@media (prefers-reduced-motion: no-preference) {
+  .gloss-first { animation: gloss-appear 820ms ease-out 1; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .gloss-first:not(.gloss-pending) { text-decoration-color: currentColor; }
+}
+@keyframes gloss-appear {
+  35% { text-decoration-color: currentColor; text-decoration-thickness: max(2px, .13em); }
+}
+@media (forced-colors: active) {
+  .gloss-term:not(.gloss-pending):focus-visible { text-decoration-color: Highlight; }
+}
+.gloss-hint {
+  /* The dark popover can be attached to a light journal page with dark ink. */
+  --paper: #f6f4ec;
+  position: fixed;
+  inset: auto;
+  margin: 0;
+  z-index: 100;
+  width: max-content;
+  max-width: min(33ch, calc(100vw - 16px));
+  padding: 9px 12px;
+  border: 2px solid #82a88f;
+  background: #232c28;
+  box-shadow: 3px 3px 0 #141317;
+  color: var(--paper);
+  font: 400 var(--small-type)/1.35 var(--display);
+}
+.gloss-hint strong { display: block; color: #b4e8c6; margin-bottom: 3px; }
+#gloss-tip-vlaha, #gloss-tip-ziviny, #gloss-tip-zasoby {
+  width: min(42ch, calc(100vw - 16px));
+  max-width: min(42ch, calc(100vw - 16px));
+  max-height: calc(100vh - 16px);
+  overflow-y: auto;
+  white-space: pre-line;
+}
+.gloss-reading { display: block; color: #a9e2ce; margin-bottom: .45em; }
+.gloss-metrics {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  margin: .55em 0 .4em;
+  padding: .3em 0;
+  background: #18221e;
+  border-block: 1px solid #536e5d;
+  color: #d7ddce;
+  text-align: center;
+}
+.gloss-metrics > span + span { border-left: 1px solid #43584c; }
+.gloss-metrics b { display: block; font-size: 1.15em; color: #a1e4b7; font-variant-numeric: tabular-nums; }
+.gloss-metrics b.loss { color: #ffae8b; }
+.gloss-comparison { display: block; color: var(--paper); margin-bottom: .65em; }
+.gloss-hint[hidden] { display: none; }

@@ -1,0 +1,24 @@
+@font-face{font-family:"DM Sans";src:url("grafika/dm-sans.ttf") format("truetype");font-weight:100 900;font-display:swap}
+@font-face{font-family:Pixelify;src:url("grafika/PixelifySans.ttf") format("truetype");font-weight:400 700;font-display:swap}
+:root{color-scheme:light;--ink:#271f2a;--muted:#615763;--paper:#f8f6f8;--white:#fff;--border:#dcd5dc;--wine:#712247;--rose:#dba6bc;--dark:#1e1722;--serif:Georgia,serif;--sans:"DM Sans","Segoe UI",sans-serif}
+*{box-sizing:border-box}
+html{scroll-padding-top:20px}
+body{margin:0;background:var(--paper);color:var(--ink);font:1rem/1.5 var(--sans);font-synthesis:none}
+body.viewer-open{overflow:hidden}
+button,input,select{font:inherit;color:inherit}
+a{color:inherit}
+button{cursor:pointer}
+:focus-visible{outline:3px solid #b14f83;outline-offset:4px}
+[hidden]{display:none!important}
+.wrap{width:min(1320px,calc(100% - clamp(40px,9vw,160px)));margin-inline:auto}
+.skip,.visually-hidden{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+.skip:focus{z-index:10;width:auto;height:auto;clip-path:none;top:10px;left:10px;padding:8px 14px;background:var(--white)}
+.top{background:#151219;color:#f8f0f3;border-bottom:1px solid #382d3a}
+.top-row{display:flex;align-items:center;justify-content:space-between;min-height:68px;gap:24px}
+.brand{display:inline-flex;align-items:center;gap:11px;text-decoration:none;font:600 1.65rem/.95 Pixelify,var(--sans);white-space:nowrap}
+.brand img{width:30px;height:35px;object-fit:contain;image-rendering:pixelated}
+.top nav{display:flex;align-items:center;gap:clamp(18px,3.3vw,48px)}
+.top nav a{font-size:.94rem;text-decoration:none;font-weight:560}
+.top nav a:hover,.cover-plate figcaption a:hover{text-decoration:underline;text-underline-offset:4px}
+.top .play-link{display:inline-flex;align-items:center;gap:9px;border:1px solid #594b5a;padding:7px 13px;border-radius:4px}
+.play-shape{width:0;height:0;border-top:5px solid transparent;border-bottom:5px solid transparent;border-left:8px solid #cddfbe}
